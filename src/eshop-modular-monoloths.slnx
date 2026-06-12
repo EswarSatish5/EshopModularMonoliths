@@ -1,0 +1,18 @@
+<Solution>
+  <Folder Name="/Bootstrapper/">
+    <Project Path="Bootstrapper/Api/Api.csproj" Id="d2b3880c-d3e1-4750-8f5d-e52162d97438" />
+  </Folder>
+  <Folder Name="/Modules/" />
+  <Folder Name="/Modules/Basket/">
+    <Project Path="Modules/Basket/Basket/Basket.csproj" Id="9c4e97fb-15a0-4973-bbf2-2fbdcfbbbdec" />
+  </Folder>
+  <Folder Name="/Modules/Catalog/">
+    <Project Path="Modules/Catalog/Catalog/Catalog.csproj" Id="d6bd10c9-fcef-41f6-b2d8-1e2078bc6ca6" />
+  </Folder>
+  <Folder Name="/Modules/Ordering/">
+    <Project Path="Modules/Ordering/Ordering/Ordering.csproj" Id="b241f1cb-fe33-4de2-b570-766c81d602fd" />
+  </Folder>
+  <Folder Name="/Shared/">
+    <Project Path="Shared/Shared/Shared.csproj" Id="c693c535-5ca6-4193-b0b0-968481071250" />
+  </Folder>
+</Solution>
