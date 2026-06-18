@@ -1,4 +1,4 @@
-﻿using Catalog.Products.Events;
+﻿
 
 namespace Catalog.Products.Models;
 
